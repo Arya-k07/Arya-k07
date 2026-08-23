@@ -62,7 +62,7 @@ const arya = {
 
 <td width="45%" align="center" valign="middle">
 
-<img src="./developer.png" width="380px"/>
+<img src="./Developer.png" width="380px"/>
 
 </td>
 
