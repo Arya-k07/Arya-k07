@@ -95,56 +95,11 @@ const arya = {
 
 ---
 
-<h2>🏆 Achievements & Highlights</h2>
+<div align="center">
 
-<table>
-<tr>
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="700" alt="Developer coding animation"/>
 
-<td width="50%" align="center">
-
-<h3>🎓 Academic Excellence</h3>
-
-B.Tech in Artificial Intelligence & Data Science
-
-<br><br>
-
-<b>CGPA: 9.42</b>
-
-</td>
-
-<td width="50%" align="center">
-
-<h3>🤖 Generative AI</h3>
-
-Built RAG systems and experimented with
-LLM fine-tuning using LoRA and PEFT.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" align="center">
-
-<h3>🧠 Machine Learning</h3>
-
-Experience with predictive modelling,
-clustering, classification and NLP.
-
-</td>
-
-<td width="50%" align="center">
-
-<h3>💻 Full-Stack AI</h3>
-
-Built AI-powered applications using
-React, FastAPI, Express.js and databases.
-
-</td>
-
-</tr>
-</table>
+</div>
 
 ---
 
@@ -498,6 +453,16 @@ Forecasting
 
 </tr>
 </table>
+
+</div>
+
+---
+
+<h2>💡 Random Dev Quote</h2>
+
+<div align="center">
+
+<p><a href="https://www.google.com/search?kgmid=%2Fm%2F024r3r&amp;q=nick+bostrom+quote+about+ML+nick+bostrom"><strong>Machine intelligence is the last invention that humanity will ever need to make.</strong></a></p>
 
 </div>
 
